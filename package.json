@@ -1,0 +1,11 @@
+{
+  "name": "job-application-tracker-pro",
+  "version": "1.0.0",
+  "description": "A full-stack job application tracker for managing internship and entry-level job searches.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "keywords": ["job-tracker", "internship-tracker", "nodejs", "express", "javascript", "rest-api", "portfolio-project"],
+  "author": "Mohsin Valliani",
+  "license": "MIT",
+  "dependencies": { "cors": "^2.8.5", "express": "^4.18.3", "uuid": "^9.0.1" }
+}

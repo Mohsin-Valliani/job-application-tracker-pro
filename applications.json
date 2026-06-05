@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-1",
+    "company": "Honeywell",
+    "role": "Software Engineering Intern",
+    "location": "Atlanta, GA",
+    "locationType": "Hybrid",
+    "salary": "$28/hr",
+    "status": "Applied",
+    "applicationDate": "2026-06-01",
+    "followUpDate": "2026-06-10",
+    "jobLink": "https://example.com",
+    "notes": "Applied through company website. Tailored resume toward backend and systems experience.",
+    "createdAt": "2026-06-01T12:00:00.000Z",
+    "updatedAt": "2026-06-01T12:00:00.000Z"
+  },
+  {
+    "id": "sample-2",
+    "company": "Capital One",
+    "role": "Technology Intern",
+    "location": "Remote",
+    "locationType": "Remote",
+    "salary": "Not specified",
+    "status": "OA",
+    "applicationDate": "2026-06-02",
+    "followUpDate": "2026-06-12",
+    "jobLink": "",
+    "notes": "Need to practice data structures and SQL before assessment.",
+    "createdAt": "2026-06-02T12:00:00.000Z",
+    "updatedAt": "2026-06-02T12:00:00.000Z"
+  }
+]
